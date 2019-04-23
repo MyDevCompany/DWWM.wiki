@@ -21,7 +21,7 @@ Voici quelques références sur le framework Bootstrap:
 
 Le livrable attendu:
 
-** Faire les 2 ateliers du site d'openClassroom sur Bootstrap. Le livrable attendu est un lien Github contenant ces deux ateliers. Deadline : Mercredi 24/04 pour 18h00 **
+**Faire les 2 ateliers du site d'openClassroom sur Bootstrap. Le livrable attendu est un lien Github contenant ces deux ateliers. Deadline : Mercredi 24/04 pour 18h00**
 
 
 ***
